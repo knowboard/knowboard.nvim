@@ -9,4 +9,5 @@ return {
     --   iconInlayHints = false,
     -- },
   },
+  capabilities = require("knowboard.interactive").capabilities,
 }

@@ -12,6 +12,14 @@ function M.setup(opts)
   vim.treesitter.language.register("yaml", "yamlld")
   vim.treesitter.language.register("xml", "rdfxml")
 
+  local interactive = require("knowboard.interactive")
+  for _, name in ipairs({
+    "knowboard.executeSparqlUpdate",
+    "knowboard.showActionGroup",
+  }) do
+    vim.lsp.commands[name] = interactive.handler
+  end
+
   vim.lsp.enable("knowboard")
 end
 
