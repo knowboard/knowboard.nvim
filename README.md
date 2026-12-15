@@ -10,6 +10,8 @@ Download and add `knowboard-lsp` to your `PATH` from [Knowboard releases](https:
 
 ## vim.pack
 
+With Neovim 0.12+ you can use the built-in `vim.pack` to add Knowboard to your config:
+
 ```lua
 vim.pack.add({ "https://github.com/knowboard/knowboard.nvim" })
 require("knowboard").setup({
@@ -23,6 +25,8 @@ require("knowboard").setup({
 ```
 
 ## LazyVim
+
+With [LazyVim](https://www.lazyvim.org), under your Neovim config add a [plugin file](https://www.lazyvim.org/configuration/plugins) (e.g. `lua/plugins/knowboard.lua`):
 
 ```lua
 return {
